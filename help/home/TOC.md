@@ -4,9 +4,9 @@ user-guide-description: 비디오 및 튜토리얼을 통해 Adobe Commerce 및 
 breadcrumb-title: 비디오 및 튜토리얼
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: 72e671ee84a7e1d4b7fef63a2a26c2706d5b3398
+source-git-commit: ad78f02569334535328e461058865f03022879aa
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1145'
 ht-degree: 2%
 ---
 
@@ -45,6 +45,7 @@ ht-degree: 2%
 + Adobe Commerce Optimizer {#adobe-commerce-optimizer}
   + [개요](../adobe-commerce-optimizer/overview.md)
   + [Adobe Commerce Optimizer의 첫 번째 인스턴스 만들기](../adobe-commerce-optimizer/create-first-instance.md)
+  + [Commerce PaaS 백엔드가 있는 Commerce Optimizer: 개요](../adobe-commerce-optimizer/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [Adobe Commerce Optimizer 인스턴스 관리](../adobe-commerce-optimizer/managing-instances.md)
   + [샘플 데이터 수집](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [GraphQL을 사용한 첫 번째 쿼리](../adobe-commerce-optimizer/first-query.md)
@@ -177,7 +178,7 @@ ht-degree: 2%
       + [견적 라인 항목 할인](../cloud-infrastructure-and-self-hosted/b2b/quotes/quote-line-item-discount.md)
       + [견적 라인 항목 노트](../cloud-infrastructure-and-self-hosted/b2b/quotes/quote-line-item-notes.md)
   + 애플리케이션 개발 및 업그레이드 {#application-development-and-upgrades}
-    + [데이터베이스 테이블 수정 우수 사례](https://experienceleague.adobe.com/docs/commerce-operations/implementation-playbook/best-practices/development/modifying-core-and-third-party-tables.html?lang=ko)
+    + [데이터베이스 테이블 수정 우수 사례](https://experienceleague.adobe.com/docs/commerce-operations/implementation-playbook/best-practices/development/modifying-core-and-third-party-tables.html)
     + [모듈 만들기](../cloud-infrastructure-and-self-hosted/application-development-and-upgrades/create-module.md)
     + [제품 속성 추가](../cloud-infrastructure-and-self-hosted/application-development-and-upgrades/add-product-attribute.md)
     + [종속성 삽입 예](../cloud-infrastructure-and-self-hosted/application-development-and-upgrades/dependency-injection.md)
@@ -278,7 +279,7 @@ ht-degree: 2%
 
 + 확장성 {#extensibility}
   + Commerce 개발자 에이전트 {#commerce-developer-agent}
-    + [개발자 에이전트 학습 경로](https://experienceleague.adobe.com/ko/docs/commerce-learn/ai-and-agentic-commerce/commerce-developer-agent/adobe-commerce-developer-agent-overview-technical-video)
+    + [개발자 에이전트 학습 경로](https://experienceleague.adobe.com/en/docs/commerce-learn/ai-and-agentic-commerce/commerce-developer-agent/adobe-commerce-developer-agent-overview-technical-video)
 
 + Storefront 개발 {#storefront-development}
   + Edge Delivery Services의 Commerce 상점 {#edge-delivery-services}
@@ -313,7 +314,7 @@ ht-degree: 2%
     + [PWA Docker 개발](../pwa/pwa-docker-development.md)
     + [개발을 위한 Venia 설정](../pwa/set-up-venia-for-dev.md)
 
-+ [AI 및 아젠틱 상거래](https://experienceleague.adobe.com/ko/docs/commerce-learn/ai-and-agentic-commerce/commerce-mcp/commerce-mcp-overview)
++ [AI 및 아젠틱 상거래](https://experienceleague.adobe.com/en/docs/commerce-learn/ai-and-agentic-commerce/commerce-mcp/commerce-mcp-overview)
 
 + 모니터링, 분석 및 지원 {#monitoring-analytics-support}
   + 가시성 {#observability}
@@ -334,4 +335,4 @@ ht-degree: 2%
     + [지원 티켓 검색, 검토, 주석 달기 및 에스컬레이션](../monitoring-analytics-support/help-and-support/search-track-comment-escalate-support-ticket.md)
     + [지원 티켓 감시자 및 상태 관리](../monitoring-analytics-support/help-and-support/add-remove-watchers-close-reopen-support-ticket.md)
 
-+ [웨비나 및 이벤트](https://experienceleague.adobe.com/ko/docs/commerce-learn/webinars-and-events/business-growth/ai-innovation)
++ [웨비나 및 이벤트](https://experienceleague.adobe.com/en/docs/commerce-learn/webinars-and-events/business-growth/ai-innovation)
