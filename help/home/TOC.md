@@ -4,9 +4,9 @@ user-guide-description: 비디오 및 튜토리얼을 통해 Adobe Commerce 및 
 breadcrumb-title: 비디오 및 튜토리얼
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: 72e671ee84a7e1d4b7fef63a2a26c2706d5b3398
+source-git-commit: ad78f02569334535328e461058865f03022879aa
 workflow-type: tm+mt
-source-wordcount: '1137'
+source-wordcount: '1145'
 ht-degree: 2%
 ---
 
@@ -45,6 +45,7 @@ ht-degree: 2%
 + Adobe Commerce Optimizer {#adobe-commerce-optimizer}
   + [개요](../adobe-commerce-optimizer/overview.md)
   + [Adobe Commerce Optimizer의 첫 번째 인스턴스 만들기](../adobe-commerce-optimizer/create-first-instance.md)
+  + [Commerce PaaS 백엔드가 있는 Commerce Optimizer: 개요](../adobe-commerce-optimizer/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-overview.md)
   + [Adobe Commerce Optimizer 인스턴스 관리](../adobe-commerce-optimizer/managing-instances.md)
   + [샘플 데이터 수집](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [GraphQL을 사용한 첫 번째 쿼리](../adobe-commerce-optimizer/first-query.md)
