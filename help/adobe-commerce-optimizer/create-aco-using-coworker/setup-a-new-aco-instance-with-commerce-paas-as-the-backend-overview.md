@@ -60,7 +60,7 @@ Adobe CX Enterprise Coworker이 Adobe Commerce on Cloud Infrastructure(PaaS)를 
 
 전체 연습에서 시리즈를 시청하거나 프로세스의 특정 부분을 위해 개별 비디오를 다시 확인하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508992?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3508997?captions=kor&learn=on)
 
 ## 관련 비디오
 
