@@ -2,9 +2,9 @@
 user-guide-title: AI 및 Agentic Commerce 비디오 및 자습서
 user-guide-description: 비디오 및 튜토리얼을 통해 Adobe Commerce의 AI 및 Agentic Commerce 기능에 대해 알아봅니다.
 breadcrumb-title: AI 및 아젠틱 Commerce
-source-git-commit: 1e3b88ec32913a3f7c47490b0140d86eb3be4f18
+source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
 workflow-type: tm+mt
-source-wordcount: '73'
+source-wordcount: '81'
 ht-degree: 2%
 ---
 
@@ -15,6 +15,7 @@ ht-degree: 2%
 + [의미 체계 검색](./semantic-search.md)
 + 아젠틱 Commerce {#agentic-commerce}
   + [제품 검색](./commerce-ai-product-discovery.md)
+  + [서드파티 상거래 플랫폼을 위한 AI 제품 검색](./commerce-ai-product-discovery-third-party-platforms.md)
   + [에이전트 작성](./agentic-authoring.md)
   + [무생식 발달](./agentic-development.md)
 
