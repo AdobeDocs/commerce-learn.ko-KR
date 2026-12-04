@@ -9,7 +9,7 @@ topic: Commerce
 role: Admin, User
 level: Intermediate
 doc-type: Technical Video
-duration: 125
+duration: 127
 last-substantial-update: 2026-12-03
 jira: KT-23186
 product_v2:
@@ -38,9 +38,9 @@ topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
 TQID: https://experienceleague.adobe.com/yp3ADDK6rjzUsJkskv7-HpjMg5b9u2lumwasdozqw-Y
-source-git-commit: ad78f02569334535328e461058865f03022879aa
+source-git-commit: 3761e4759c611b08e7b6077cd767f667fddbb67b
 workflow-type: tm+mt
-source-wordcount: '177'
+source-wordcount: '187'
 ht-degree: 0%
 ---
 # Commerce PaaS 백엔드가 있는 Commerce Optimizer: 개요
@@ -60,5 +60,8 @@ Adobe CX Enterprise Coworker이 Adobe Commerce on Cloud Infrastructure(PaaS)를 
 
 전체 연습에서 시리즈를 시청하거나 프로세스의 특정 부분을 위해 개별 비디오를 다시 확인하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508992?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3508997?captions=kor&learn=on)
 
+## 관련 비디오
+
+* [PaaS가 있는 Commerce Optimizer 사이트에 대한 사전 요구 사항](./setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
