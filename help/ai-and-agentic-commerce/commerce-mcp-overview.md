@@ -43,4 +43,4 @@ Adobe Commerce용 구매자 MCP 서버는 개발자가 실시간 상거래 데�
 
 ## 추가 리소스
 
-구매자 MCP 서버에 대한 자세한 내용은 [구매자 MCP 서버 안내서](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview)를 참조하세요.
+구매자 MCP 서버에 대한 자세한 내용은 [구매자 MCP 서버 안내서](https://experienceleague.adobe.com/ko/docs/commerce/shopper-mcp/overview)를 참조하세요.
