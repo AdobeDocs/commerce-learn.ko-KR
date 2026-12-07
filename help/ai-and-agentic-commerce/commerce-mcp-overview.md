@@ -1,6 +1,6 @@
 ---
-title: Commerce MCP 개요
-description: Commerce MCP와 Adobe Commerce이 전체 카탈로그 및 장바구니 액세스 권한이 있는 AI를 사용하여 제품 검색에서 체크아웃에 이르기까지 쇼핑을 대화로 전환하는 방법에 대해 알아봅니다.
+title: 구매자 MCP 서버 개요
+description: 구매자 MCP 서버 및 Adobe Commerce이 전체 카탈로그 및 장바구니 액세스 권한을 가진 AI를 사용하여 제품 검색에서 체크아웃에 이르기까지 쇼핑을 대화로 전환하는 방법에 대해 알아봅니다.
 role: User
 level: Beginner
 doc-type: Value Video
@@ -16,16 +16,14 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: b6410d3ce45ad1c0bdb92c8b1272a281029b97fb
 workflow-type: tm+mt
-source-wordcount: '155'
+source-wordcount: '173'
 ht-degree: 0%
 ---
-# Commerce MCP 개요
+# 구매자 MCP 서버 개요
 
-[!BADGE 준비 중]{type=Informative tooltip="이 기능은 곧 제공될 예정이며 변경될 수 있습니다."}
-
-Adobe Commerce용 Commerce MCP는 개발자가 실시간 상거래 데이터 및 도구를 사용하여 검색에서 체크아웃에 이르기까지 사용자 지정 에이전트 경험을 구축할 수 있도록 지원합니다. 이 비디오에서 맞춤형 AI 어시스턴트는 Commerce MCP를 사용하여 구매자 의도를 이해하고 관련 제품 추천을 제공함으로써 대화를 전환합니다.
+Adobe Commerce용 구매자 MCP 서버는 개발자가 실시간 상거래 데이터 및 도구를 사용하여 검색에서 체크아웃에 이르기까지 사용자 정의 에이전트 경험을 구축할 수 있도록 지원합니다. 이 비디오에서 맞춤형 AI 어시스턴트는 쇼퍼 MCP 서버를 사용하여 쇼퍼 의도를 이해하고 관련 제품 추천을 제공함으로써 대화를 전환으로 전환합니다.
 
 ## 이 비디오는 누구의 것입니까?
 
@@ -41,4 +39,8 @@ Adobe Commerce용 Commerce MCP는 개발자가 실시간 상거래 데이터 및
 * 다른 곳으로 이동하지 않고 대화 내에서 체크아웃 완료됨
 * 구매한 제품에 대한 구매 후 컨텍스트 기반 지침
 
->[!VIDEO](https://video.tv.adobe.com/v/3492319?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/3492285)
+
+## 추가 리소스
+
+구매자 MCP 서버에 대한 자세한 내용은 [구매자 MCP 서버 안내서](https://experienceleague.adobe.com/en/docs/commerce/shopper-mcp/overview)를 참조하세요.
