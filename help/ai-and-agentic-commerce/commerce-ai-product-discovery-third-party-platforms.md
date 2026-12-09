@@ -16,9 +16,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: bd84d6fbf7f409e9e02b6e3a343d9fd7d7b7d101
 workflow-type: tm+mt
-source-wordcount: '385'
+source-wordcount: '419'
 ht-degree: 0%
 ---
 
@@ -56,4 +56,8 @@ Adobe Brand Visibility과 Adobe Commerce Optimizer의 통합으로 서드파티 
 * 카탈로그 강화를 통해 구매자 중심 제품 이름 및 설명 생성
 * 보강된 제품 콘텐츠를 다시 Salesforce Commerce Cloud에 동기화하고 업데이트된 상점 경험을 봅니다
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509188?captions=kor)
+
+## 추가 리소스
+
+상거래 카탈로그를 Adobe Brand Visibility에 연결하는 방법에 대한 자세한 내용은 [Adobe Brand Visibility과 상거래 카탈로그 통합 가이드](https://experienceleague.adobe.com/ko/docs/commerce/abv-integration/overview)를 참조하세요.

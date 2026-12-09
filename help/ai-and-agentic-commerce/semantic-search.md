@@ -16,7 +16,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 3d7c98821c2ea524f6eb09505431c9d98c8ab432
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
 source-wordcount: '212'
 ht-degree: 0%
@@ -44,5 +44,5 @@ ht-degree: 0%
 
 ## 추가 리소스
 
-- Adobe Commerce on Cloud, on-prem 및 Adobe Commerce as a Cloud Service에 대한 배포는 _실시간 검색 안내서_&#x200B;에서 [[!DNL Live Search] 의미 체계 검색](https://experienceleague.adobe.com/ko/docs/commerce/live-search/live-search-admin/semantic-search){target="_blank"}을 참조하십시오.
-- Adobe Commerce Optimizer을 사용하는 배포의 경우 _Commerce Optimizer 안내서_&#x200B;에서 [의미 체계 검색](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/setup/semantic-search){target="_blank"}을 참조하십시오.
+* Adobe Commerce on Cloud, on-prem 및 Adobe Commerce as a Cloud Service에 대한 배포는 _실시간 검색 안내서_&#x200B;에서 [[!DNL Live Search] 의미 체계 검색](https://experienceleague.adobe.com/ko/docs/commerce/live-search/live-search-admin/semantic-search){target="_blank"}을 참조하십시오.
+* Adobe Commerce Optimizer을 사용하는 배포의 경우 _Commerce Optimizer 안내서_&#x200B;에서 [의미 체계 검색](https://experienceleague.adobe.com/ko/docs/commerce/optimizer/setup/semantic-search){target="_blank"}을 참조하십시오.
