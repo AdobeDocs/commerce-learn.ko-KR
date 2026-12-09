@@ -56,7 +56,7 @@ Adobe Brand Visibility과 Adobe Commerce Optimizer의 통합으로 서드파티 
 * 카탈로그 강화를 통해 구매자 중심 제품 이름 및 설명 생성
 * 보강된 제품 콘텐츠를 다시 Salesforce Commerce Cloud에 동기화하고 업데이트된 상점 경험을 봅니다
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509188?captions=kor)
 
 ## 추가 리소스
 
