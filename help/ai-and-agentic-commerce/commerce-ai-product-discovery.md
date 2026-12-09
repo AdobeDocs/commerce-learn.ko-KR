@@ -63,4 +63,4 @@ ht-degree: 0%
 
 ## 추가 리소스
 
-AI 에이전트가 제품에 액세스하고 이해하고 쇼핑객 의도에 맞게 연결하는 방법을 개선하는 방법에 대한 자세한 내용은 [AI 제품 검색 가이드](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)를 참조하십시오.
+AI 에이전트가 제품에 액세스하고 이해하고 쇼핑객 의도에 맞게 연결하는 방법을 개선하는 방법에 대한 자세한 내용은 [AI 제품 검색 가이드](https://experienceleague.adobe.com/ko/docs/commerce-admin/ai-product-discovery/guide-overview)를 참조하십시오.

@@ -60,4 +60,4 @@ Adobe Brand Visibility과 Adobe Commerce Optimizer의 통합으로 서드파티 
 
 ## 추가 리소스
 
-상거래 카탈로그를 Adobe Brand Visibility에 연결하는 방법에 대한 자세한 내용은 [Adobe Brand Visibility과 상거래 카탈로그 통합 가이드](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)를 참조하세요.
+상거래 카탈로그를 Adobe Brand Visibility에 연결하는 방법에 대한 자세한 내용은 [Adobe Brand Visibility과 상거래 카탈로그 통합 가이드](https://experienceleague.adobe.com/ko/docs/commerce/abv-integration/overview)를 참조하세요.
