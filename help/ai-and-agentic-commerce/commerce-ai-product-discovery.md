@@ -31,9 +31,9 @@ topic_v2:
 subfeature_v2:
   - id: 3c398179-d35a-51ba-b317-6c5b95feef5e
     internal-label: Logs
-source-git-commit: 7d59ca483f8200ee622280aa628fd4cdf3bf233b
+source-git-commit: d8b4bdbb7e1a3ca586498879d3dcfd51ff709cb6
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '274'
 ht-degree: 0%
 ---
 # Commerce AI 제품 검색
@@ -59,5 +59,8 @@ ht-degree: 0%
 * AI에 최적화된 제품 이름 및 설명을 생성하는 카탈로그 보강
 * AI Content Visibility Checker을 사용한 개선 사항 유효성 검사
 
->[!VIDEO](https://video.tv.adobe.com/v/3492328?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/3492287)
 
+## 추가 리소스
+
+AI 에이전트가 제품에 액세스하고 이해하고 쇼핑객 의도에 맞게 연결하는 방법을 개선하는 방법에 대한 자세한 내용은 [AI 제품 검색 가이드](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview)를 참조하십시오.
