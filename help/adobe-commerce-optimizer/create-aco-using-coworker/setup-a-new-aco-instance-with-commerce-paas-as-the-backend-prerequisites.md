@@ -36,7 +36,7 @@ Adobe CX Enterprise Coworker을 사용하여 PaaS(Adobe Commerce on cloud infras
 
 이 세션은 사전 요구 사항만 확인합니다. 다음 세션에서는 연결 세부 정보 수집을 다룹니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509223)
+>[!VIDEO](https://video.tv.adobe.com/v/3509228?captions=kor)
 
 ## 관련 비디오
 
