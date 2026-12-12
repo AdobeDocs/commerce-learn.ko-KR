@@ -50,7 +50,7 @@ Adobe Commerce Cloud 프로젝트에서 다양한 환경의 IP 주소를 감지�
 
 * Adobe Commerce Cloud에서 모든 환경의 IP 주소를 찾는 방법에 대해 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3457493?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510221?captions=kor&learn=on)
 
 ## IP 주소를 가져오는 명령
 

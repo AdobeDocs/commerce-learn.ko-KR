@@ -61,7 +61,7 @@ Adobe CX Enterprise Coworker을 사용하여 PaaS(클라우드 인프라)의 Ado
 
 이 세션은 연결 세부 정보만 수집합니다. 이러한 값은 이후 시리즈의 구성 작업에 사용할 수 있도록 합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510344)
+>[!VIDEO](https://video.tv.adobe.com/v/3510349?captions=kor)
 
 ## 관련 비디오
 
