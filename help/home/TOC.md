@@ -4,9 +4,9 @@ user-guide-description: 비디오 및 튜토리얼을 통해 Adobe Commerce 및 
 breadcrumb-title: 비디오 및 튜토리얼
 auto-video-transcripts: true
 author: Russell A.
-source-git-commit: 784cb93358e13c078cb3b29ebcf723c2cc0e10d6
+source-git-commit: aa3af37f6618c7f3abab55422541b56ea6cd8ce8
 workflow-type: tm+mt
-source-wordcount: '1168'
+source-wordcount: '1176'
 ht-degree: 2%
 ---
 
@@ -49,6 +49,7 @@ ht-degree: 2%
   + [PaaS가 있는 Commerce Optimizer 사이트에 대한 사전 요구 사항](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-prerequisites.md)
   + [PaaS를 사용한 Commerce Optimizer에 대한 연결 세부 정보](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-connection-details.md)
   + [Commerce Optimizer 커넥터 설치 및 동기화 확인](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-commerce-connector-install-enable-integration-and-initial-sync-and-verify-the-sync.md)
+  + [Commerce Optimizer을 위한 Edge Delivery 상점 준비](../adobe-commerce-optimizer/create-aco-using-coworker/setup-a-new-aco-instance-with-commerce-paas-as-the-backend-preparation-for-the-edge-delivery-storefront.md)
   + [Adobe Commerce Optimizer 인스턴스 관리](../adobe-commerce-optimizer/managing-instances.md)
   + [샘플 데이터 수집](../adobe-commerce-optimizer/ingest-sample-data.md)
   + [GraphQL을 사용한 첫 번째 쿼리](../adobe-commerce-optimizer/first-query.md)
@@ -181,7 +182,7 @@ ht-degree: 2%
       + [견적 라인 항목 할인](../cloud-infrastructure-and-self-hosted/b2b/quotes/quote-line-item-discount.md)
       + [견적 라인 항목 노트](../cloud-infrastructure-and-self-hosted/b2b/quotes/quote-line-item-notes.md)
   + 애플리케이션 개발 및 업그레이드 {#application-development-and-upgrades}
-    + [데이터베이스 테이블 수정 우수 사례](https://experienceleague.adobe.com/docs/commerce-operations/implementation-playbook/best-practices/development/modifying-core-and-third-party-tables.html?lang=ko)
+    + [데이터베이스 테이블 수정 우수 사례](https://experienceleague.adobe.com/docs/commerce-operations/implementation-playbook/best-practices/development/modifying-core-and-third-party-tables.html)
     + [모듈 만들기](../cloud-infrastructure-and-self-hosted/application-development-and-upgrades/create-module.md)
     + [제품 속성 추가](../cloud-infrastructure-and-self-hosted/application-development-and-upgrades/add-product-attribute.md)
     + [종속성 삽입 예](../cloud-infrastructure-and-self-hosted/application-development-and-upgrades/dependency-injection.md)
@@ -282,7 +283,7 @@ ht-degree: 2%
 
 + 확장성 {#extensibility}
   + Commerce 개발자 에이전트 {#commerce-developer-agent}
-    + [개발자 에이전트 학습 경로](https://experienceleague.adobe.com/ko/docs/commerce-learn/ai-and-agentic-commerce/commerce-developer-agent/adobe-commerce-developer-agent-overview-technical-video)
+    + [개발자 에이전트 학습 경로](https://experienceleague.adobe.com/en/docs/commerce-learn/ai-and-agentic-commerce/commerce-developer-agent/adobe-commerce-developer-agent-overview-technical-video)
 
 + Storefront 개발 {#storefront-development}
   + Edge Delivery Services의 Commerce 상점 {#edge-delivery-services}
@@ -338,4 +339,4 @@ ht-degree: 2%
     + [지원 티켓 검색, 검토, 주석 달기 및 에스컬레이션](../monitoring-analytics-support/help-and-support/search-track-comment-escalate-support-ticket.md)
     + [지원 티켓 감시자 및 상태 관리](../monitoring-analytics-support/help-and-support/add-remove-watchers-close-reopen-support-ticket.md)
 
-+ [웨비나 및 이벤트](https://experienceleague.adobe.com/ko/docs/commerce-learn/webinars-and-events/business-growth/ai-innovation)
++ [웨비나 및 이벤트](https://experienceleague.adobe.com/en/docs/commerce-learn/webinars-and-events/business-growth/ai-innovation)
