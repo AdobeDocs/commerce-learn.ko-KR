@@ -65,4 +65,4 @@ API 자격 증명, 특히 클라이언트 암호를 비공개로 유지합니다
 
 커넥터가 설치되고 카탈로그 동기화가 확인된 상태에서 구현의 다음 단계를 위해 Coworker로 돌아갑니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3510539?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510544?captions=kor&learn=on)
